@@ -1,0 +1,17 @@
+# Secrets -- never commit
+.env
+
+# Java build artifacts
+*.class
+
+# Runtime artifacts
+dispatch_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
